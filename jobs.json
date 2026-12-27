@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 13:51 UTC",
+  "updated_at": "2026-12-27 14:05 UTC",
   "jobs": [
     {
       "id": "bsj:https://berlinstartupjobs.com/design-ux/lead-product-designer-f-m-d-no-german-required-allo-technology-gmbh/",
@@ -18,6 +18,36 @@
       "source": "Berlin Startup Jobs"
     },
     {
+      "id": "jobicy:172026",
+      "title": "Design Engineer - UK",
+      "company": "Ashby",
+      "location": "UK",
+      "region": "Europe Remote",
+      "work_mode": "Remote",
+      "tags": [
+        "Senior"
+      ],
+      "posted_at": "2026-12-27",
+      "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,…",
+      "url": "https://jobicy.com/jobs/172026-design-engineer-uk-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "jobicy:172023",
+      "title": "Design Engineer - EU",
+      "company": "Ashby",
+      "location": "Croatia,  Estonia,  Germany,  Ireland,  Italy,  Portugal,  Romania,  Spain,  Sweden,  Switzerland",
+      "region": "Europe Remote",
+      "work_mode": "Remote",
+      "tags": [
+        "Senior"
+      ],
+      "posted_at": "2026-12-27",
+      "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,…",
+      "url": "https://jobicy.com/jobs/172023-design-engineer-eu-2",
+      "source": "Jobicy"
+    },
+    {
       "id": "arbeitnow:pcb-design-engineer-80-100-ruthi-249400",
       "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
       "company": "Veratron AG",
@@ -30,36 +60,6 @@
       "posted_at": "2026-12-26",
       "summary": "Wer wir sind Wir sind die Veratron AG - ein weltweit operierendes Entwicklungs- und Produktionsunternehmen, welches seit dem Jahr 1972 anspruchsvolle und innovative Instrumentierungen für Fahrzeuge aller Art vertreibt. Angefangen mit Geschwindigkeits- und Drehzahlmessern für Personenwagen über Motorrad- und Fahrradtachos, Sensoren, Steuermodule und weitere s…",
       "url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "jobicy:171760",
-      "title": "Staff Product Designer, AI Models",
-      "company": "GitLab",
-      "location": "Israel,  Poland,  UK",
-      "region": "Europe Remote",
-      "work_mode": "Remote",
-      "tags": [
-        "Director"
-      ],
-      "posted_at": "2026-12-26",
-      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure softwa…",
-      "url": "https://jobicy.com/jobs/171760-staff-product-designer-ai-models",
-      "source": "Jobicy"
-    },
-    {
-      "id": "arbeitnow:staff-product-designer-web-foundations-berlin-111629",
-      "title": "Staff Product Designer, Web Foundations",
-      "company": "intercom",
-      "location": "Berlin",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Product Design"
-      ],
-      "posted_at": "2026-12-25",
-      "summary": "<div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from servi…",
-      "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
       "source": "Arbeitnow"
     },
     {
@@ -78,6 +78,21 @@
       "source": "Arbeitnow"
     },
     {
+      "id": "arbeitnow:staff-product-designer-web-foundations-berlin-111629",
+      "title": "Staff Product Designer, Web Foundations",
+      "company": "intercom",
+      "location": "Berlin",
+      "region": "DACH",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Product Design"
+      ],
+      "posted_at": "2026-12-25",
+      "summary": "<div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from servi…",
+      "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
+      "source": "Arbeitnow"
+    },
+    {
       "id": "arbeitnow:junior-ux-ui-designer-frankfurt-84620",
       "title": "(Junior) UX/UI Designer (m/w/d)",
       "company": "ABRIO GmbH",
@@ -91,51 +106,6 @@
       "summary": "Stell dir vor, es ist dein erster Tag als (Junior) UX/UI Designer (m/w/d) bei ABRIO. Du wirst herzlich von einem motivierten und kreativen Team empfangen. Nach einem ersten gemeinsamen Team-Lunch tauchst du direkt in die Welt des E-Commerce ein – mit spannenden Projekten für führende Marken aus den Bereichen D2C, B2C und B2B. Du merkst schnell: Hier kannst d…",
       "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/junior-ux-ui-designer-frankfurt-84620",
       "source": "Arbeitnow"
-    },
-    {
-      "id": "jobicy:171648",
-      "title": "Staff Product Designer, AI Automations and Events",
-      "company": "GitLab",
-      "location": "Israel,  Poland,  UK",
-      "region": "Europe Remote",
-      "work_mode": "Remote",
-      "tags": [
-        "Director"
-      ],
-      "posted_at": "2026-12-25",
-      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure softwa…",
-      "url": "https://jobicy.com/jobs/171648-staff-product-designer-ai-automations-and-events",
-      "source": "Jobicy"
-    },
-    {
-      "id": "jobicy:171608",
-      "title": "Product Designer (UI/UX)",
-      "company": "BJAK",
-      "location": "Sweden",
-      "region": "Europe Remote",
-      "work_mode": "Remote",
-      "tags": [
-        "Any"
-      ],
-      "posted_at": "2026-12-25",
-      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
-      "url": "https://jobicy.com/jobs/171608-product-designer-ui-ux-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "jobicy:171607",
-      "title": "Lead Brand Designer",
-      "company": "BJAK",
-      "location": "France",
-      "region": "Europe Remote",
-      "work_mode": "Remote",
-      "tags": [
-        "Senior"
-      ],
-      "posted_at": "2026-12-25",
-      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
-      "url": "https://jobicy.com/jobs/171607-lead-brand-designer-3",
-      "source": "Jobicy"
     },
     {
       "id": "arbeitnow:brand-designer-ai-ops-zurich-333947",
@@ -183,21 +153,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "arbeitnow:principal-product-designer-design-systems-berlin-385095",
-      "title": "Principal Product Designer, Design Systems",
-      "company": "intercom",
-      "location": "Berlin",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Product Design"
-      ],
-      "posted_at": "2026-12-24",
-      "summary": "<div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from servi…",
-      "url": "https://www.arbeitnow.com/jobs/companies/intercom/principal-product-designer-design-systems-berlin-385095",
-      "source": "Arbeitnow"
-    },
-    {
       "id": "arbeitnow:ux-researcher-amsterdam-387061",
       "title": "UX Researcher",
       "company": "Teampicnic",
@@ -225,22 +180,6 @@
       "posted_at": "2026-12-23",
       "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we…",
       "url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "arbeitnow:senior-pcb-design-engineer-zurich-216549",
-      "title": "Senior PCB Design Engineer",
-      "company": "Destinusgroup",
-      "location": "Zürich, Switzerland",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Aviation & Aerospace",
-        "R&D & Engineering"
-      ],
-      "posted_at": "2026-12-22",
-      "summary": "Imagine this, you take ownership of complex electronic hardware, transforming technical requirements into reliable, high-performance flight computers. As a Senior PCB Design Engineer at Destinus, you will drive hardware development from concept to validation, working alongside multidisciplinary engineering teams to ensure seamless system integration. This is…",
-      "url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/senior-pcb-design-engineer-zurich-216549",
       "source": "Arbeitnow"
     },
     {
