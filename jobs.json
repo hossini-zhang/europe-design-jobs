@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 14:05 UTC",
+  "updated_at": "2026-12-28 17:20 UTC",
   "jobs": [
     {
       "id": "bsj:https://berlinstartupjobs.com/design-ux/lead-product-designer-f-m-d-no-german-required-allo-technology-gmbh/",
@@ -16,6 +16,21 @@
       "summary": "Be allO’s first in-house designer, and design the tools and AI agents thousands of restaurants use every day. Read more »",
       "url": "https://berlinstartupjobs.com/design-ux/lead-product-designer-f-m-d-no-german-required-allo-technology-gmbh/",
       "source": "Berlin Startup Jobs"
+    },
+    {
+      "id": "greenhouse:vinteden:5089430101",
+      "title": "Senior Design Engineer, Design System",
+      "company": "Vinted",
+      "location": "Amsterdam, Netherlands",
+      "region": "Benelux",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Design"
+      ],
+      "posted_at": "2026-12-28",
+      "summary": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2> <p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second li…",
+      "url": "https://careers.vinted.com/jobs/5089430101?gh_jid=5089430101",
+      "source": "Greenhouse"
     },
     {
       "id": "jobicy:172026",
@@ -93,21 +108,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "arbeitnow:junior-ux-ui-designer-frankfurt-84620",
-      "title": "(Junior) UX/UI Designer (m/w/d)",
-      "company": "ABRIO GmbH",
-      "location": "Frankfurt, Hessen, Deutschland",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "UX/UI Design"
-      ],
-      "posted_at": "2026-12-25",
-      "summary": "Stell dir vor, es ist dein erster Tag als (Junior) UX/UI Designer (m/w/d) bei ABRIO. Du wirst herzlich von einem motivierten und kreativen Team empfangen. Nach einem ersten gemeinsamen Team-Lunch tauchst du direkt in die Welt des E-Commerce ein – mit spannenden Projekten für führende Marken aus den Bereichen D2C, B2C und B2B. Du merkst schnell: Hier kannst d…",
-      "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/junior-ux-ui-designer-frankfurt-84620",
-      "source": "Arbeitnow"
-    },
-    {
       "id": "arbeitnow:brand-designer-ai-ops-zurich-333947",
       "title": "Brand Designer - AI & Ops",
       "company": "Intonate",
@@ -135,21 +135,6 @@
       "posted_at": "2026-12-24",
       "summary": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that oper…",
       "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-web-zurich-473068",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-354601",
-      "title": "Senior Product Designer (Remote in Europe)",
-      "company": "Finom",
-      "location": "Amsterdam",
-      "region": "Benelux",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Product Design"
-      ],
-      "posted_at": "2026-12-24",
-      "summary": "About Finom   Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform.…",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-354601",
       "source": "Arbeitnow"
     },
     {
@@ -453,6 +438,22 @@
       "summary": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving.…",
       "url": "https://jobs.ashbyhq.com/ramp/baa94095-c976-46d0-8d18-25a951950714",
       "source": "Ashby"
+    },
+    {
+      "id": "lever:pnlfin:08d589e7-dcc5-4eea-8145-99e01c621c91",
+      "title": "Senior Product Designer (Remote in Europe)",
+      "company": "Finom",
+      "location": "Amsterdam",
+      "region": "Benelux",
+      "work_mode": "Remote",
+      "tags": [
+        "Product Design",
+        "Full Time"
+      ],
+      "posted_at": "2026-08-31",
+      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform. W…",
+      "url": "https://jobs.eu.lever.co/pnlfin/08d589e7-dcc5-4eea-8145-99e01c621c91",
+      "source": "Lever"
     },
     {
       "id": "ashby:Linear:5b9997fd-7507-4437-8fd7-14178c99ab5d",
