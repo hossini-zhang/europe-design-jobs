@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 17:20 UTC",
+  "updated_at": "2026-12-29 15:29 UTC",
   "jobs": [
     {
       "id": "bsj:https://berlinstartupjobs.com/design-ux/lead-product-designer-f-m-d-no-german-required-allo-technology-gmbh/",
@@ -18,6 +18,51 @@
       "source": "Berlin Startup Jobs"
     },
     {
+      "id": "arbeitnow:head-of-design-all-genders-munich-53268",
+      "title": "Head of Design (all genders)",
+      "company": "yummy",
+      "location": "Munich",
+      "region": "DACH",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Graphic Arts and Communication Design"
+      ],
+      "posted_at": "2026-12-29",
+      "summary": "Yup, this is yummy! Wir revolutionieren (natürlich!), wie Menschen essen, auch wenn es mal schnell gehen muss. Unsere Mission: Real food. But instant. Kein Chemiemüll, kein Kompromiss beim Geschmack und deiner Gesundheit – dafür Nutri-Score A, Clean Label und genug Protein & Fibre, um wirklich satt zu werden. Produziert in Deutschland, zubereitet in wenigen …",
+      "url": "https://www.arbeitnow.com/jobs/companies/yummy/head-of-design-all-genders-munich-53268",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "arbeitnow:senior-design-engineer-design-system-amsterdam-281121",
+      "title": "Senior Design Engineer, Design System",
+      "company": "Vinteden",
+      "location": "Amsterdam",
+      "region": "Benelux",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Design"
+      ],
+      "posted_at": "2026-12-29",
+      "summary": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2> <p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second li…",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-design-engineer-design-system-amsterdam-281121",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
+      "title": "Senior Product Designer (Remote in Europe)",
+      "company": "Finom",
+      "location": "Amsterdam",
+      "region": "Benelux",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Product Design"
+      ],
+      "posted_at": "2026-12-28",
+      "summary": "About Finom   Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform.…",
+      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-462554",
+      "source": "Arbeitnow"
+    },
+    {
       "id": "greenhouse:vinteden:5089430101",
       "title": "Senior Design Engineer, Design System",
       "company": "Vinted",
@@ -31,36 +76,6 @@
       "summary": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2> <p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second li…",
       "url": "https://careers.vinted.com/jobs/5089430101?gh_jid=5089430101",
       "source": "Greenhouse"
-    },
-    {
-      "id": "jobicy:172026",
-      "title": "Design Engineer - UK",
-      "company": "Ashby",
-      "location": "UK",
-      "region": "Europe Remote",
-      "work_mode": "Remote",
-      "tags": [
-        "Senior"
-      ],
-      "posted_at": "2026-12-27",
-      "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,…",
-      "url": "https://jobicy.com/jobs/172026-design-engineer-uk-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "jobicy:172023",
-      "title": "Design Engineer - EU",
-      "company": "Ashby",
-      "location": "Croatia,  Estonia,  Germany,  Ireland,  Italy,  Portugal,  Romania,  Spain,  Sweden,  Switzerland",
-      "region": "Europe Remote",
-      "work_mode": "Remote",
-      "tags": [
-        "Senior"
-      ],
-      "posted_at": "2026-12-27",
-      "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,…",
-      "url": "https://jobicy.com/jobs/172023-design-engineer-eu-2",
-      "source": "Jobicy"
     },
     {
       "id": "arbeitnow:pcb-design-engineer-80-100-ruthi-249400",
@@ -93,36 +108,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "arbeitnow:staff-product-designer-web-foundations-berlin-111629",
-      "title": "Staff Product Designer, Web Foundations",
-      "company": "intercom",
-      "location": "Berlin",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Product Design"
-      ],
-      "posted_at": "2026-12-25",
-      "summary": "<div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from servi…",
-      "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "arbeitnow:brand-designer-ai-ops-zurich-333947",
-      "title": "Brand Designer - AI & Ops",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Brand & Design"
-      ],
-      "posted_at": "2026-12-24",
-      "summary": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that oper…",
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-ai-ops-zurich-333947",
-      "source": "Arbeitnow"
-    },
-    {
       "id": "arbeitnow:brand-designer-web-zurich-473068",
       "title": "Brand Designer - Web",
       "company": "Intonate",
@@ -138,21 +123,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "arbeitnow:ux-researcher-amsterdam-387061",
-      "title": "UX Researcher",
-      "company": "Teampicnic",
-      "location": "Amsterdam",
-      "region": "Benelux",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Creative"
-      ],
-      "posted_at": "2026-12-23",
-      "summary": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <h2><strong>In a nutshell&nbsp;</strong></h2> <p>As a UX researcher on Picnic's <a href=\"https://medium.com/design-bootcamp/discover-internal-product-design-the-work-behind-the-customer-experience…",
-      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
-      "source": "Arbeitnow"
-    },
-    {
       "id": "arbeitnow:product-designer-ui-ux-zurich-277695",
       "title": "Product Designer (UI/UX)",
       "company": "Bjak",
@@ -165,6 +135,21 @@
       "posted_at": "2026-12-23",
       "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we…",
       "url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "arbeitnow:ux-researcher-amsterdam-387061",
+      "title": "UX Researcher",
+      "company": "Teampicnic",
+      "location": "Amsterdam",
+      "region": "Benelux",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Creative"
+      ],
+      "posted_at": "2026-12-23",
+      "summary": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <h2><strong>In a nutshell&nbsp;</strong></h2> <p>As a UX researcher on Picnic's <a href=\"https://medium.com/design-bootcamp/discover-internal-product-design-the-work-behind-the-customer-experience…",
+      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
       "source": "Arbeitnow"
     },
     {
@@ -438,22 +423,6 @@
       "summary": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving.…",
       "url": "https://jobs.ashbyhq.com/ramp/baa94095-c976-46d0-8d18-25a951950714",
       "source": "Ashby"
-    },
-    {
-      "id": "lever:pnlfin:08d589e7-dcc5-4eea-8145-99e01c621c91",
-      "title": "Senior Product Designer (Remote in Europe)",
-      "company": "Finom",
-      "location": "Amsterdam",
-      "region": "Benelux",
-      "work_mode": "Remote",
-      "tags": [
-        "Product Design",
-        "Full Time"
-      ],
-      "posted_at": "2026-08-31",
-      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform. W…",
-      "url": "https://jobs.eu.lever.co/pnlfin/08d589e7-dcc5-4eea-8145-99e01c621c91",
-      "source": "Lever"
     },
     {
       "id": "ashby:Linear:5b9997fd-7507-4437-8fd7-14178c99ab5d",
