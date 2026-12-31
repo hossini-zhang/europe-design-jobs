@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:46 UTC",
+  "updated_at": "2026-12-31 14:57 UTC",
   "jobs": [
     {
       "id": "bsj:https://berlinstartupjobs.com/design-ux/lead-product-designer-f-m-d-no-german-required-allo-technology-gmbh/",
@@ -18,34 +18,49 @@
       "source": "Berlin Startup Jobs"
     },
     {
-      "id": "arbeitnow:mobile-ui-designer-germany-303949",
-      "title": "Mobile UI Designer",
-      "company": "Bjak",
-      "location": "Germany",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
+      "id": "jobicy:173787",
+      "title": "Senior Design Engineer",
+      "company": "Enode",
+      "location": "Europe",
+      "region": "Europe Remote",
+      "work_mode": "Remote",
       "tags": [
-        "Creative/Marketing"
+        "Senior"
       ],
-      "posted_at": "2026-12-30",
-      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we…",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-ui-designer-germany-303949",
-      "source": "Arbeitnow"
+      "posted_at": "2026-12-31",
+      "summary": "About Enode The grid was built for predictable, centralised power. Today it's absorbing intermittent supply from grid scale solar and wind, alongside dynamic demand from EVs, heat pumps, and home batteries. The missing piece is software that can connect and orchestrate these devices at scale. We’re the layer between the home and the grid. Our…",
+      "url": "https://jobicy.com/jobs/173787-senior-design-engineer-2",
+      "source": "Jobicy"
     },
     {
-      "id": "arbeitnow:product-designer-ui-ux-germany-261855",
-      "title": "Product Designer (UI/UX)",
-      "company": "Bjak",
-      "location": "Germany",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
+      "id": "jobicy:173714",
+      "title": "Staff Design Engineer - UK",
+      "company": "Ashby",
+      "location": "UK",
+      "region": "Europe Remote",
+      "work_mode": "Remote",
       "tags": [
-        "Creative/Marketing"
+        "Senior"
       ],
-      "posted_at": "2026-12-30",
-      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we…",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-designer-ui-ux-germany-261855",
-      "source": "Arbeitnow"
+      "posted_at": "2026-12-31",
+      "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,…",
+      "url": "https://jobicy.com/jobs/173714-staff-design-engineer-uk-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "jobicy:173711",
+      "title": "Staff Design Engineer - EU",
+      "company": "Ashby",
+      "location": "Croatia,  Estonia,  Germany,  Ireland,  Italy,  Portugal,  Romania,  Spain,  Sweden,  Switzerland",
+      "region": "Europe Remote",
+      "work_mode": "Remote",
+      "tags": [
+        "Senior"
+      ],
+      "posted_at": "2026-12-31",
+      "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,…",
+      "url": "https://jobicy.com/jobs/173711-staff-design-engineer-eu-2",
+      "source": "Jobicy"
     },
     {
       "id": "arbeitnow:ui-designer-ai-neobank-app-zurich-102529",
@@ -90,6 +105,36 @@
       "posted_at": "2026-12-30",
       "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we…",
       "url": "https://www.arbeitnow.nl/jobs/companies/bjak/product-designer-ui-ux-netherlands-206955",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "arbeitnow:mobile-ui-designer-germany-303949",
+      "title": "Mobile UI Designer",
+      "company": "Bjak",
+      "location": "Germany",
+      "region": "DACH",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Creative/Marketing"
+      ],
+      "posted_at": "2026-12-30",
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we…",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-ui-designer-germany-303949",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "arbeitnow:product-designer-ui-ux-germany-261855",
+      "title": "Product Designer (UI/UX)",
+      "company": "Bjak",
+      "location": "Germany",
+      "region": "DACH",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Creative/Marketing"
+      ],
+      "posted_at": "2026-12-30",
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we…",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-designer-ui-ux-germany-261855",
       "source": "Arbeitnow"
     },
     {
@@ -183,21 +228,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "jobicy:173139",
-      "title": "Senior Product Designer (100% Remote within Spain)",
-      "company": "Docplanner",
-      "location": "Spain",
-      "region": "Europe Remote",
-      "work_mode": "Remote",
-      "tags": [
-        "Senior"
-      ],
-      "posted_at": "2026-12-29",
-      "summary": "Welcome to the good side of tech At Docplanner, we’re on a mission to help people live longer, healthier lives. We built the ultimate healthcare powerhouse: doctors partnered with AI. Having already built one of the world’s largest digital healthcare ecosystems—simplifying practice management for doctors and making care instantly accessible for millions of p…",
-      "url": "https://jobicy.com/jobs/173139-senior-product-designer-100-remote-within-spain",
-      "source": "Jobicy"
-    },
-    {
       "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
       "title": "Senior Product Designer (Remote in Europe)",
       "company": "Finom",
@@ -255,51 +285,6 @@
       "posted_at": "2026-12-25",
       "summary": "It has never been more important to be future-proof. That’s why Studytube offers organisations and their employees an inspiring learning platform, which allows everyone to activate their true potential and to take their future into their own hands. Studytube offers some of the most feature-rich learning tools available today. As a result, we’re looking for a…",
       "url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "arbeitnow:brand-designer-ai-ops-zurich-333947",
-      "title": "Brand Designer - AI & Ops",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Brand & Design"
-      ],
-      "posted_at": "2026-12-24",
-      "summary": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that oper…",
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-ai-ops-zurich-333947",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "arbeitnow:brand-designer-web-zurich-473068",
-      "title": "Brand Designer - Web",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Brand & Design"
-      ],
-      "posted_at": "2026-12-24",
-      "summary": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that oper…",
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-web-zurich-473068",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "arbeitnow:ux-researcher-amsterdam-387061",
-      "title": "UX Researcher",
-      "company": "Teampicnic",
-      "location": "Amsterdam",
-      "region": "Benelux",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Creative"
-      ],
-      "posted_at": "2026-12-23",
-      "summary": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <h2><strong>In a nutshell&nbsp;</strong></h2> <p>As a UX researcher on Picnic's <a href=\"https://medium.com/design-bootcamp/discover-internal-product-design-the-work-behind-the-customer-experience…",
-      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
       "source": "Arbeitnow"
     },
     {
