@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 15:27 UTC",
+  "updated_at": "2027-01-02 14:09 UTC",
   "jobs": [
     {
       "id": "bsj:https://berlinstartupjobs.com/design-ux/lead-product-designer-f-m-d-no-german-required-allo-technology-gmbh/",
@@ -16,6 +16,51 @@
       "summary": "Be allO’s first in-house designer, and design the tools and AI agents thousands of restaurants use every day. Read more »",
       "url": "https://berlinstartupjobs.com/design-ux/lead-product-designer-f-m-d-no-german-required-allo-technology-gmbh/",
       "source": "Berlin Startup Jobs"
+    },
+    {
+      "id": "arbeitnow:engineering-manager-design-system-berlin-273109",
+      "title": "Engineering Manager - Design System (x/f/m)",
+      "company": "Doctolib",
+      "location": "Berlin",
+      "region": "DACH",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Engineering"
+      ],
+      "posted_at": "2027-01-02",
+      "summary": "Your mission At Doctolib, we're building digital health solutions used by more than 90 million patients and 520,000 healthcare professionals across Europe. The quality, consistency, and accessibility of our interfaces are critical to that mission. That's exactly what our Design System team makes possible. As Engineering Manager of the Design System team, you…",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/engineering-manager-design-system-berlin-273109",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "arbeitnow:senior-product-designer-ai-healthtech-berlin-364022",
+      "title": "Senior Product Designer (m/f/d) - AI healthtech",
+      "company": "Voize",
+      "location": "Berlin",
+      "region": "DACH",
+      "work_mode": "Hybrid/Onsite",
+      "tags": [
+        "Product"
+      ],
+      "posted_at": "2027-01-02",
+      "summary": "Why voize? Because we're more than just a job! voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . More than 200,000 nurses already use voize across Germany, the US, the UK and France, and we are backed by a $50M Series A led …",
+      "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-product-designer-ai-healthtech-berlin-364022",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "jobicy:174448",
+      "title": "Product Design Lead",
+      "company": "Carrot",
+      "location": "Anywhere",
+      "region": "Europe Remote",
+      "work_mode": "Remote",
+      "tags": [
+        "Senior"
+      ],
+      "posted_at": "2027-01-02",
+      "summary": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from…",
+      "url": "https://jobicy.com/jobs/174448-product-design-lead-2",
+      "source": "Jobicy"
     },
     {
       "id": "arbeitnow:senior-product-designer-berlin-251806",
@@ -184,21 +229,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
-      "title": "Senior Product Designer (Remote in Europe)",
-      "company": "Finom",
-      "location": "Amsterdam",
-      "region": "Benelux",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Product Design"
-      ],
-      "posted_at": "2026-12-28",
-      "summary": "About Finom   Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform.…",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-462554",
-      "source": "Arbeitnow"
-    },
-    {
       "id": "greenhouse:vinteden:5089430101",
       "title": "Senior Design Engineer, Design System",
       "company": "Vinted",
@@ -212,21 +242,6 @@
       "summary": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2> <p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second li…",
       "url": "https://careers.vinted.com/jobs/5089430101?gh_jid=5089430101",
       "source": "Greenhouse"
-    },
-    {
-      "id": "arbeitnow:pcb-design-engineer-80-100-ruthi-249400",
-      "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
-      "company": "Veratron AG",
-      "location": "Rüthi, Sankt Gallen, Schweiz",
-      "region": "DACH",
-      "work_mode": "Hybrid/Onsite",
-      "tags": [
-        "Electrical & Software Engineering"
-      ],
-      "posted_at": "2026-12-26",
-      "summary": "Wer wir sind Wir sind die Veratron AG - ein weltweit operierendes Entwicklungs- und Produktionsunternehmen, welches seit dem Jahr 1972 anspruchsvolle und innovative Instrumentierungen für Fahrzeuge aller Art vertreibt. Angefangen mit Geschwindigkeits- und Drehzahlmessern für Personenwagen über Motorrad- und Fahrradtachos, Sensoren, Steuermodule und weitere s…",
-      "url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
-      "source": "Arbeitnow"
     },
     {
       "id": "greenhouse:gitlab:8987667002",
@@ -499,6 +514,22 @@
       "summary": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving.…",
       "url": "https://jobs.ashbyhq.com/ramp/baa94095-c976-46d0-8d18-25a951950714",
       "source": "Ashby"
+    },
+    {
+      "id": "lever:pnlfin:08d589e7-dcc5-4eea-8145-99e01c621c91",
+      "title": "Senior Product Designer (Remote in Europe)",
+      "company": "Finom",
+      "location": "Amsterdam",
+      "region": "Benelux",
+      "work_mode": "Remote",
+      "tags": [
+        "Product Design",
+        "Full Time"
+      ],
+      "posted_at": "2026-08-31",
+      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform. W…",
+      "url": "https://jobs.eu.lever.co/pnlfin/08d589e7-dcc5-4eea-8145-99e01c621c91",
+      "source": "Lever"
     },
     {
       "id": "ashby:Linear:5b9997fd-7507-4437-8fd7-14178c99ab5d",
